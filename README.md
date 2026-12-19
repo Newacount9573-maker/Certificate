@@ -24,7 +24,7 @@
 }
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",Tahoma,Vazirmatn,system-ui,sans-serif}
+body{margin:10;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",Tahoma,Vazirmatn,system-ui,sans-serif}
 .note{background:var(--note-bg);color:var(--note-ink);border-bottom:1px solid var(--note-line);padding:10px 16px;text-align:center;font-size:14px}
 .note b{font-weight:700}
 main{max-width:860px;margin:0 auto;padding:24px 16px 48px}
