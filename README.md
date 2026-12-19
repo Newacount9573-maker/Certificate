@@ -31,6 +31,8 @@ body{margin:0;font-family:"Inter","Segoe UI",system-ui,-apple-system,sans-serif;
 .subtitle{color:var(--muted);font-size:14px;font-family:ui-monospace,"SF Mono",Menlo,monospace}
 .sample-badge{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:13px;font-weight:600;
   color:var(--sample-ink);background:var(--sample-bg);padding:6px 14px;border-radius:999px}
+.verified{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:13px;font-weight:600;
+  color:#15803d;background:#dcfce7;padding:6px 14px;border-radius:999px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);
   margin-bottom:18px;overflow:hidden;transition:box-shadow .2s ease}
 .card:hover{box-shadow:var(--shadow-md)}
@@ -85,51 +87,61 @@ table.data-table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:
     <span class="eyebrow">Certificate Record</span>
     <h1>Certificate of Origin — Sample</h1><!-- ✏️ EDIT: heading -->
     <div class="subtitle">Ref: SAMPLE-000123</div><!-- ✏️ EDIT: reference number -->
-    <div class="sample-badge">Sample data, not an official record</div><!-- ✏️ EDIT/REMOVE: demo badge -->
+    <div class="verified"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="14" height="14" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Sample Certificate (demo data)</div><!-- ✏️ EDIT: green badge text -->
   </header>
 
   <section class="card" data-collapsible>
     <div class="card-header" role="button" tabindex="0" aria-expanded="true"><h2>General</h2><span class="chevron">▾</span></div>
-    <div class="card-body"><div class="info-grid">
-      <div class="info-row"><span class="key">Type</span><span class="value">Sample type A</span></div><!-- ✏️ EDIT -->
+    <div class="card-body">
+    <div class="info-grid">
+      <div class="info-row"><span class="key">CO Type</span><span class="value">Sample type A</span></div><!-- ✏️ EDIT -->
       <div class="info-row"><span class="key">Issue Date</span><span class="value mono">2026/01/01</span></div><!-- ✏️ EDIT -->
       <div class="info-row"><span class="key">Reference Number</span><span class="value mono">SAMPLE-000123</span></div><!-- ✏️ EDIT -->
-      <div class="info-row"><span class="key">Issuing Organization</span><span class="value">Example Chamber of Commerce (fictional)</span></div><!-- ✏️ EDIT -->
-      <div class="info-row"><span class="key">Branch</span><span class="value">Example Chamber, Main Branch</span></div><!-- ✏️ EDIT -->
-      <div class="info-row"><span class="key">Signed by</span><span class="value">Jane Example — Sample Officer</span></div><!-- ✏️ EDIT -->
-    </div></div>
+      <div class="info-row"><span class="key">QR-Code</span><span class="value mono">SAMPLE-QR-0000-PLACEHOLDER</span></div><!-- ✏️ EDIT -->
+      <div class="info-row"><span class="key">Certifying Organization</span><span class="value">Example Chamber of Commerce (fictional)</span></div><!-- ✏️ EDIT -->
+      <div class="info-row"><span class="key">Authority Branch</span><span class="value">Example Chamber, Main Branch</span></div><!-- ✏️ EDIT -->
+      <div class="info-row"><span class="key">Authenticator Name and Position</span><span class="value">Jane Example — Sample Officer</span></div><!-- ✏️ EDIT -->
+    </div>
+    </div>
   </section>
 
   <section class="card" data-collapsible>
     <div class="card-header" role="button" tabindex="0" aria-expanded="true"><h2>Exporter</h2><span class="chevron">▾</span></div>
-    <div class="card-body"><div class="info-grid">
+    <div class="card-body">
+    <div class="info-grid">
       <div class="info-row"><span class="key">ID</span><span class="value mono">0000000001</span></div><!-- ✏️ EDIT -->
       <div class="info-row"><span class="key">Company Name</span><span class="value">Sample Export Co., Ltd.</span></div><!-- ✏️ EDIT -->
-      <div class="info-row"><span class="key">Email</span><span class="value mono">info@example.com</span></div><!-- ✏️ EDIT -->
+      <div class="info-row"><span class="key">Name</span><span class="value">Sample Export Co., Ltd.</span></div><!-- ✏️ EDIT -->
+      <div class="info-row"><span class="key">Tel</span><span class="value mono">Email: info@example.com</span></div><!-- ✏️ EDIT -->
       <div class="info-row"><span class="key">Address</span><span class="value">1 Example Street, Sample City</span></div><!-- ✏️ EDIT -->
       <div class="info-row"><span class="key">On behalf of</span><span class="value empty">No information found.</span></div><!-- ✏️ EDIT -->
-    </div></div>
+    </div>
+    </div>
   </section>
 
   <section class="card" data-collapsible>
     <div class="card-header" role="button" tabindex="0" aria-expanded="true"><h2>Consignee</h2><span class="chevron">▾</span></div>
-    <div class="card-body"><div class="info-grid">
+    <div class="card-body">
+    <div class="info-grid">
       <div class="info-row"><span class="key">Destination Country</span><span class="value">Sampleland</span></div><!-- ✏️ EDIT -->
       <div class="info-row"><span class="key">Consignee Name</span><span class="value">Demo Import Logistics Ltd.</span></div><!-- ✏️ EDIT -->
       <div class="info-row"><span class="key">Consignee Address</span><span class="value">Unit 5, Demo Building, Test Road, Example Town</span></div><!-- ✏️ EDIT -->
-      <div class="info-row"><span class="key">Telephone</span><span class="value mono">+00 000 000 0000</span></div><!-- ✏️ EDIT -->
-      <div class="info-row"><span class="key">Notify to</span><span class="value mono">Email: notify@example.com</span></div><!-- ✏️ EDIT -->
-    </div></div>
+      <div class="info-row"><span class="key">Telephone</span><span class="value mono">Mr. Sample +00 000 000 0000</span></div><!-- ✏️ EDIT -->
+      <div class="info-row"><span class="key">Notify to</span><span class="value mono">E-mail: notify@example.com</span></div><!-- ✏️ EDIT -->
+    </div>
+    </div>
   </section>
 
   <section class="card" data-collapsible>
     <div class="card-header" role="button" tabindex="0" aria-expanded="true"><h2>Transportation</h2><span class="chevron">▾</span></div>
     <div class="card-body">
-      <div class="info-grid"><div class="info-row"><span class="key">Export Type</span><span class="value">By road</span></div></div><!-- ✏️ EDIT -->
+    <div class="info-grid">
+      <div class="info-row"><span class="key">Export Type</span><span class="value">On Ground</span></div><!-- ✏️ EDIT -->
+    </div>
       <div class="table-wrap"><table class="data-table">
-        <thead><tr><th>Row</th><th>Delivery Border</th><th>Transit Type</th><th>Vehicle</th><th>Bill of Lading</th><th>Description</th></tr></thead>
+        <thead><tr><th>Row</th><th>Goods Delivery Border</th><th>Transit Type Title</th><th>Vehicle Specification</th><th>Bill Of Lading Serial</th><th>Transit Description</th></tr></thead>
         <tbody>
-          <tr><td>1</td><td class="empty-cell">—</td><td>By road</td><td>TRUCK-000-SAMPLE</td><td class="empty-cell">—</td><td class="empty-cell">—</td></tr><!-- ✏️ EDIT: copy this row to add more -->
+          <tr><td>1</td><td class="empty-cell">—</td><td>On Ground</td><td>TRUCK-000-SAMPLE</td><td class="empty-cell">—</td><td class="empty-cell">—</td></tr><!-- ✏️ EDIT: copy this row to add more -->
         </tbody>
       </table></div>
     </div>
@@ -137,19 +149,23 @@ table.data-table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:
 
   <section class="card" data-collapsible>
     <div class="card-header" role="button" tabindex="0" aria-expanded="true"><h2>Goods</h2><span class="chevron">▾</span></div>
-    <div class="card-body"><div class="table-wrap"><table class="data-table">
-      <thead><tr><th>Row</th><th>HS Code</th><th>Title</th><th>Amount</th><th>Unit</th><th>Gross Weight</th><th>Net Weight</th><th>Weight Unit</th><th>Invoice No</th><th>Invoice Date</th></tr></thead>
-      <tbody>
-        <tr><td>1</td><td>000000</td><td>Sample goods</td><td class="num">1,000</td><td>Carton</td><td class="num">10,000</td><td class="num">9,000</td><td>Kg</td><td>INV-SAMPLE-1</td><td>2026-01-01</td></tr><!-- ✏️ EDIT: copy this row to add more -->
-      </tbody>
-    </table></div></div>
+    <div class="card-body">
+      <div class="table-wrap"><table class="data-table">
+        <thead><tr><th>Row</th><th>HS Code</th><th>Title</th><th>Amount</th><th>Unit Type</th><th>2nd Amount</th><th>2nd Unit</th><th>Origin Criterion</th><th>Gross Weight</th><th>Net Weight</th><th>Weight Unit</th><th>Invoice No</th><th>Invoice Date</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>000000</td><td>Sample goods</td><td class="num">1,000</td><td>Carton</td><td class="empty-cell">—</td><td></td><td>P</td><td class="num">10,000</td><td class="num">9,000</td><td>Kg</td><td>INV-SAMPLE-1</td><td>2026-01-01</td></tr><!-- ✏️ EDIT: copy this row to add more -->
+        </tbody>
+      </table></div>
+    </div>
   </section>
 
   <section class="card" data-collapsible>
-    <div class="card-header" role="button" tabindex="0" aria-expanded="true"><h2>Notes</h2><span class="chevron">▾</span></div>
-    <div class="card-body"><div class="info-grid">
-      <div class="info-row"><span class="key">Description</span><span class="value empty">No information found.</span></div><!-- ✏️ EDIT -->
-    </div></div>
+    <div class="card-header" role="button" tabindex="0" aria-expanded="true"><h2>For Official Use</h2><span class="chevron">▾</span></div>
+    <div class="card-body">
+    <div class="info-grid">
+      <div class="info-row"><span class="key">CO Description</span><span class="value empty">No information found.</span></div><!-- ✏️ EDIT -->
+    </div>
+    </div>
   </section>
 
   <div class="actions no-print">
