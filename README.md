@@ -1,9 +1,9 @@
-<سلام خانم شهسواری>
+
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sample Certificate Record Page</title> <!-- ✏️ EDIT: page title -->
+<title> Certificate Record Page</title> <!-- ✏️ EDIT: page title -->
 <meta name="claude:search" content="Certificate of Origin">
 <style>
 :root{
@@ -57,8 +57,8 @@ button.alt{background:transparent;color:var(--accent)}
 <body>
 <main>
   <header>
-    <p>Certificate record (sample)</p>
-    <h1>Certificate of Origin — Sample Layout</h1> <!-- ✏️ EDIT: heading -->
+    <p>Certificate record</p>
+    <h1>Certificate of Origin</h1> <!-- ✏️ EDIT: heading -->
     <span class="ref">Ref: <strong>SAMPLE-000123</strong></span><span class="badge">Sample data</span> <!-- ✏️ EDIT: reference number and "Sample data" badge -->
   </header>
 
