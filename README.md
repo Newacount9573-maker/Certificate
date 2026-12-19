@@ -65,9 +65,9 @@ button.alt{background:transparent;color:var(--accent)}
   <details open>
     <summary>General</summary>
     <dl>
-      <div class="row"><dt>Certificate type</dt><dd>Sample type A</dd><!-- ✏️ EDIT --></div>
-      <div class="row"><dt>Issue date</dt><dd>2026-01-01</dd><!-- ✏️ EDIT --></div>
-      <div class="row"><dt>Reference number</dt><dd>SAMPLE-000123</dd><!-- ✏️ EDIT --></div>
+      <div class="row"><dt>  Certificate type</dt><dd>Sample type A</dd><!-- ✏️ EDIT --></div>
+      <div class="row"><dt>  Issue date</dt><dd>2026-01-01</dd><!-- ✏️ EDIT --></div>
+      <div class="row"><dt>  Reference number</dt><dd>SAMPLE-000123</dd><!-- ✏️ EDIT --></div>
       <div class="row"><dt>Issuing organization</dt><dd>Example Chamber of Commerce (fictional)</dd><!-- ✏️ EDIT --></div>
       <div class="row"><dt>Signed by</dt><dd>Jane Example, Sample Officer</dd><!-- ✏️ EDIT --></div>
     </dl>
