@@ -1,10 +1,10 @@
-<!DOCTYPE html>
+<سلام خانم شهسواری>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sample Certificate Record Page (Demo)</title> <!-- ✏️ EDIT: page title -->
-<meta name="claude:search" content="A demo page that shows how a trade certificate record could be laid out: collapsible sections for general details, exporter, consignee, transport and goods. All names and numbers are made up. Looks like a clean document viewer with a green accent. Similar to a shipment or document lookup page.">
+<title>Sample Certificate Record Page</title> <!-- ✏️ EDIT: page title -->
+<meta name="claude:search" content="Certificate of Origin">
 <style>
 :root{
   --bg:#f3f5f2; --surface:#ffffff; --ink:#1d2a24; --muted:#5d6b64; --line:#d5ddd8;
@@ -12,7 +12,7 @@
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
 }
-@media (prefers-color-scheme:dark){
+@media (prefers-color-scheme:light){
   :root:not([data-theme="light"]){
     --bg:#121815; --surface:#1a221e; --ink:#e6ede9; --muted:#93a39a; --line:#2c3832;
     --accent:#5fc59a; --accent-ink:#0b1a13; --note-bg:#3a2f0c; --note-ink:#f3dc98; --note-line:#6b5718;
